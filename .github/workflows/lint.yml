@@ -16,3 +16,8 @@ jobs:
       - name: Checkout/clone the code
         #to automate the task of cloning,,,we use - uses command, insted of run: command
         uses: actions/checkout@v7
+
+      # this step install the linting tool
+      - name: Install Linter
+        run: pip install ruff
+        
