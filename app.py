@@ -1,6 +1,6 @@
 # Checking linter working
-# ruff 
-# Flask application
+# ruff checking
+# Flask App
 from flask import Flask, render_template
 app = Flask(__name__)
 
